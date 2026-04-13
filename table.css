@@ -1,0 +1,43 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+
+    table {
+      margin: 30px auto;
+      border-collapse: collapse;
+      width: 70%;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    th, td {
+      padding: 15px;
+      border: 1px solid #ddd;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .blue1 { background: #cce5ff; }
+    .blue2 { background: #99ccff; }
+    .blue3 { background: #66b3ff; }
+    .blue4 { background: #3399ff; color: white; }
+    .blue5 { background: #0073e6; color: white; }
+
+
+    .green1 { background: #d4edda; }
+    .green2 { background: #a8e6a3; }
+    .green3 { background: #74d680; }
+    .green4 { background: #3cb371; color: white; }
+    .green5 { background: #1e7f3f; color: white; }
+
+   
+    .red1 { background: #f8d7da; }
+    .red2 { background: #f5a6a6; }
+    .red3 { background: #f08080; }
+    .red4 { background: #e74c3c; color: white; }
+    .red5 { background: #c0392b; color: white; }
